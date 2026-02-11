@@ -4,12 +4,12 @@ class DevonicGUI:
     def __init__(self, root):
         self.root = root
         self.root.title("Devonic - Lyric Engine")
-        self.root.geometry("700x500")
+        self.root.geometry("300x300")
         self.root.configure(bg="#121212") 
         
         self.text_widget = tk.Text(
             root,
-            bg="#121212",
+            bg="#CC0FA3",
             fg="#e0e0e0",
             font=("Consolas", 18, "bold"), 
             wrap=tk.WORD,
@@ -27,19 +27,27 @@ class DevonicGUI:
         
        
         self.lines = [
-            ("Bak; bu yol dikenli,", "yellow", 200), 
-            ("yürümesi zor.", "yellow", 200),
-            ("Yalnız kalacaksın.", "yellow", 100),
-            ("Kimse sana inanmayacak.", "yellow", 100),
-            ("Yorulacaksın,", "yellow", 100),
-            ("sıkılacaksın...", "yellow", 1300), 
-            ("", "", 300), 
-            ("Yürek zorluk gördükçe güçlenir!", "green", 900), 
-            ("Kolaylıkta yozlaşır.", "green", 1100),
-            ("", "", 10),
-            ("Devonic Vision 2026", "green", 1000), 
+            ("","", 200)
+            ("Tarafınızdan iletilen son mesaj incelenmiş ve içeriği değerlendirilmiştir.", "yellow", 0), 
+            ("Yapıcı ve saygılı bir iletişim ortamı, her türlü diyaloğun temelini oluşturur. ", "yellow", 0),
+            ("Ancak", "yellow", 500),
+            ("İletilen ifadeler bu çerçevenin dışında kaldığından,", "yellow", 100),
+            ("Tarafımca herhangi bir uzlaşma süreci başlatılması mümkün görülmemektedir. ", "yellow", 100),
+            ("Karşılıklı saygıya dayalı bir iletişim anlayışı benimsendiğinde, bu durum yeniden değerlendirilebilir.", "yellow", 1300), 
+            ("Bilginize sunarım", "green", 300), 
+            # ("Yürek zorluk gördükçe güçlenir!", "green", 900), 
+            # ("Kolaylıkta yozlaşır.", "green", 1100),
+            # ("", "", 10),
+            # ("Devonic Vision 2026", "green", 1000), 
         ]
+        
+        
+         
+        
+        
+        
 
+        
         
         
 

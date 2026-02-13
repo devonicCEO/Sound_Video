@@ -34,7 +34,7 @@ class DevonicGUI:
             ("Yarınki seni inşa etmek için", "yellow", 100),
             ("bugünkü rahatından vazgeçmelisin.", "green", 1300), 
             ("","",0),
-            ("Devonic Visyon","yellow",0),
+            ("Devonic Visyon 2026","yellow",0),
         ]
         
         self.current_line = 0
